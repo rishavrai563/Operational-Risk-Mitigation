@@ -1,0 +1,43 @@
+======================================================================
+  FINANCIAL RISK ASSESSMENT REPORT
+  Model: XGBoost Fraud Detector
+  Classification: INTERNAL — Risk Committee Use Only
+======================================================================
+
+Cost Matrix Configuration:
+  False Negative (Missed Fraud)  : $   -100.00
+  False Positive (Flagged Legit) : $    -10.00
+  Asymmetry Ratio (FN/FP)        : 10.0x
+
+──────────────────────────────────────────────────────────────────────
+  COMPARATIVE THRESHOLD ANALYSIS
+──────────────────────────────────────────────────────────────────────
+
+  Metric                                  Standard    Optimized
+  ─────────────────────────────────── ──────────── ────────────
+  Decision Threshold                          0.50         0.89
+  Recall (Fraud Detection Rate)             0.8333       0.8125
+  Precision                                 0.1541       0.5235
+  F1-Score                                  0.2602       0.6367
+
+  False Negatives (Missed Fraud)                16           18
+  False Positives (Flagged Legit)              439           71
+
+──────────────────────────────────────────────────────────────────────
+  FINANCIAL IMPACT ANALYSIS
+──────────────────────────────────────────────────────────────────────
+
+  Loss from Missed Fraud (FN)         $   -1,600.00 $   -1,800.00
+  Loss from False Alarms (FP)         $   -4,390.00 $     -710.00
+  TOTAL FINANCIAL LOSS                $   -5,990.00 $   -2,510.00
+
+══════════════════════════════════════════════════════════════════════
+  BUSINESS IMPACT SUMMARY
+══════════════════════════════════════════════════════════════════════
+
+  Dollar Savings (Optimized vs Standard) : $+3,480.00
+  Loss Reduction                         : +58.1%
+  Additional Fraud Caught                : -2
+  Additional False Alarms                : -368
+
+══════════════════════════════════════════════════════════════════════

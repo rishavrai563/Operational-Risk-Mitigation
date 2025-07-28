@@ -1,0 +1,5 @@
+data/creditcard.csv
+artifacts/*.joblib
+__pycache__/
+*.pyc
+.DS_Store
